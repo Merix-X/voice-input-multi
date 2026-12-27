@@ -1,0 +1,5 @@
+name: voice-input
+version: "1.0.0"
+description: Voice input via NeMo-Speech.cpp ASR — dictate into the conversation
+provides_tools:
+  - voice_input

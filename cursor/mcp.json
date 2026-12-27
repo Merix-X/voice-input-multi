@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "voice-input": {
+      "command": "node",
+      "args": ["../mcp-server/server.js"],
+      "cwd": "../mcp-server"
+    }
+  }
+}

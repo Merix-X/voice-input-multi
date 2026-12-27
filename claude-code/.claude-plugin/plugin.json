@@ -1,0 +1,8 @@
+{
+  "name": "voice-input",
+  "description": "Voice input via NeMo-Speech.cpp ASR — dictate into the conversation",
+  "version": "1.0.0",
+  "author": {
+    "name": "Merix-X"
+  }
+}

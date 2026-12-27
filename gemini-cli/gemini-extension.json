@@ -1,0 +1,24 @@
+{
+  "name": "voice-input",
+  "version": "1.0.0",
+  "description": "Voice input via NeMo-Speech.cpp ASR — dictate into the conversation",
+  "mcpServers": {
+    "voice-input": {
+      "command": "node",
+      "args": ["../mcp-server/server.js"],
+      "cwd": "../mcp-server"
+    }
+  },
+  "settings": [
+    {
+      "name": "ASR URL",
+      "description": "NeMo-Speech.cpp base URL",
+      "envVar": "OPENCODE_VOICE_ASR_URL"
+    },
+    {
+      "name": "Ollama URL",
+      "description": "Ollama base URL for cleanup",
+      "envVar": "OPENCODE_VOICE_OLLAMA_URL"
+    }
+  ]
+}

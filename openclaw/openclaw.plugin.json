@@ -1,0 +1,13 @@
+{
+  "id": "voice-input",
+  "name": "Voice Input",
+  "version": "1.0.0",
+  "description": "Voice input via NeMo-Speech.cpp ASR — dictate into the conversation",
+  "author": "Merix-X",
+  "entry": "./index.js",
+  "main": "./index.js",
+  "activation": {
+    "onStartup": true
+  },
+  "capabilities": ["tool"]
+}

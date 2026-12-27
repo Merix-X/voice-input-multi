@@ -1,0 +1,7 @@
+description = "Record audio and transcribe via NeMo-Speech.cpp"
+prompt = """
+Record audio from the configured microphone and transcribe it using NeMo-Speech.cpp ASR.
+If translation is enabled, translate the result to English and clean it up.
+Return the final text.
+"""
+command = "python3 ../voice_core.py full"
